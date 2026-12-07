@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcemcmtjj:bits_from_coal"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "ingredients": [
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "item": "emomcemcmtjj:coal_chunk",
+      "count": 8
+    }
+  }
+}

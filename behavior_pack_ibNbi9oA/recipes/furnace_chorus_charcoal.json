@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "emomcemcmtjj:furnace_chorus_charcoal"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "minecraft:popped_chorus_fruit",
+    "output": "emomcemcmtjj:chorus_charcoal",
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

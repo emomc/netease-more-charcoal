@@ -1,0 +1,69 @@
+{
+  "resource_pack_name": "more_charcoal",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "mcc_apple_charcoal": {
+      "textures": "textures/items/apple_charcoal"
+    },
+    "mcc_beet_charcoal": {
+      "textures": "textures/items/beet_charcoal"
+    },
+    "mcc_carrot_charcoal": {
+      "textures": "textures/items/carrot_charcoal"
+    },
+    "mcc_sugarcane_charcoal": {
+      "textures": "textures/items/sugarcane_charcoal"
+    },
+    "mcc_melon_charcoal": {
+      "textures": "textures/items/melon_charcoal"
+    },
+    "mcc_potato_charcoal": {
+      "textures": "textures/items/potato_charcoal"
+    },
+    "mcc_egg_charcoal": {
+      "textures": "textures/items/egg_charcoal"
+    },
+    "mcc_chorus_charcoal": {
+      "textures": "textures/items/chorus_charcoal"
+    },
+    "mcc_bread_charcoal": {
+      "textures": "textures/items/bread_charcoal"
+    },
+    "mcc_charcoal_chunk": {
+      "textures": "textures/items/charcoal_chunk"
+    },
+    "mcc_coal_chunk": {
+      "textures": "textures/items/coal_chunk"
+    },
+    "emomcemcmtjj:charcoal_block": {
+      "textures": "textures/blocks/charcoal_block"
+    },
+    "emomcemcmtjj:apple_charcoal_block": {
+      "textures": "textures/blocks/apple_charcoal_block"
+    },
+    "emomcemcmtjj:beet_charcoal_block": {
+      "textures": "textures/blocks/beet_charcoal_block"
+    },
+    "emomcemcmtjj:carrot_charcoal_block": {
+      "textures": "textures/blocks/carrot_charcoal_block"
+    },
+    "emomcemcmtjj:sugarcane_charcoal_block": {
+      "textures": "textures/blocks/sugarcane_charcoal_block"
+    },
+    "emomcemcmtjj:melon_charcoal_block": {
+      "textures": "textures/blocks/melon_charcoal_block"
+    },
+    "emomcemcmtjj:potato_charcoal_block": {
+      "textures": "textures/blocks/potato_charcoal_block"
+    },
+    "emomcemcmtjj:egg_charcoal_block": {
+      "textures": "textures/blocks/egg_charcoal_block"
+    },
+    "emomcemcmtjj:chorus_charcoal_block": {
+      "textures": "textures/blocks/chorus_charcoal_block"
+    },
+    "emomcemcmtjj:bread_charcoal_block": {
+      "textures": "textures/blocks/bread_charcoal_block"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.60",
+  "emomcemcmtjj:charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:apple_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:beet_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:carrot_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:sugarcane_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:melon_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:potato_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:egg_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:chorus_charcoal_block": {
+    "sound": "stone"
+  },
+  "emomcemcmtjj:bread_charcoal_block": {
+    "sound": "stone"
+  }
+}

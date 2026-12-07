@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "emomcemcmtjj:furnace_beet_charcoal"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "minecraft:beetroot",
+    "output": "emomcemcmtjj:beet_charcoal",
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

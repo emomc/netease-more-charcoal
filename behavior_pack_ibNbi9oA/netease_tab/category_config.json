@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "more_charcoal",
+      "labelText": "itemCategory.name.more_charcoal",
+      "icon": "textures/ui/more_charcoal_tab",
+      "sort_by_identifier": false
+    }
+  ]
+}

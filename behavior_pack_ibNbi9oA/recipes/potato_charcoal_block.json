@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemcmtjj:potato_charcoal_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "pattern": [
+      "CCC",
+      "CCC",
+      "CCC"
+    ],
+    "key": {
+      "C": {
+        "item": "emomcemcmtjj:potato_charcoal"
+      }
+    },
+    "result": {
+      "item": "emomcemcmtjj:potato_charcoal_block",
+      "count": 1
+    }
+  }
+}

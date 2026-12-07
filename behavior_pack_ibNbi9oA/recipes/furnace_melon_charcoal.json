@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "emomcemcmtjj:furnace_melon_charcoal"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "minecraft:melon_slice",
+    "output": "emomcemcmtjj:melon_charcoal",
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

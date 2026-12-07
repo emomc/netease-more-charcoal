@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "group_name": "itemGroup.name.more_charcoal.fuel",
+      "icon": "emomcemcmtjj:apple_charcoal",
+      "list": [
+        "emomcemcmtjj:apple_charcoal",
+        "emomcemcmtjj:beet_charcoal",
+        "emomcemcmtjj:carrot_charcoal",
+        "emomcemcmtjj:sugarcane_charcoal",
+        "emomcemcmtjj:melon_charcoal",
+        "emomcemcmtjj:potato_charcoal",
+        "emomcemcmtjj:egg_charcoal",
+        "emomcemcmtjj:chorus_charcoal",
+        "emomcemcmtjj:bread_charcoal",
+        "emomcemcmtjj:charcoal_chunk",
+        "emomcemcmtjj:coal_chunk"
+      ]
+    },
+    {
+      "group_name": "itemGroup.name.more_charcoal.blocks",
+      "icon": "emomcemcmtjj:charcoal_block",
+      "list": [
+        "emomcemcmtjj:charcoal_block",
+        "emomcemcmtjj:apple_charcoal_block",
+        "emomcemcmtjj:beet_charcoal_block",
+        "emomcemcmtjj:carrot_charcoal_block",
+        "emomcemcmtjj:sugarcane_charcoal_block",
+        "emomcemcmtjj:melon_charcoal_block",
+        "emomcemcmtjj:potato_charcoal_block",
+        "emomcemcmtjj:egg_charcoal_block",
+        "emomcemcmtjj:chorus_charcoal_block",
+        "emomcemcmtjj:bread_charcoal_block"
+      ]
+    }
+  ]
+}

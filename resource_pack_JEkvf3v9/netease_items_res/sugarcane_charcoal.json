@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemcmtjj:sugarcane_charcoal",
+      "category": "more_charcoal"
+    },
+    "components": {
+      "minecraft:icon": "mcc_sugarcane_charcoal"
+    }
+  }
+}

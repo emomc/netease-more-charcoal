@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "More Charcoal port. Textures and design by al132 (Dark-Arcana/more-charcoal), All Rights Reserved.",
+    "min_engine_version": [
+      1,
+      21,
+      120
+    ],
+    "name": "木碳++",
+    "uuid": "5b2c4b31-ca5e-4e4b-82ab-1808304a8138",
+    "version": [
+      0,
+      0,
+      5
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a18e3ecf-a6a0-46fc-89a0-953e38d2e663",
+      "version": [
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "b2de77d6-96de-4c72-829f-c9592c170a1f",
+      "version": [
+        0,
+        0,
+        5
+      ]
+    }
+  ]
+}

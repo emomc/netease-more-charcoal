@@ -1,0 +1,38 @@
+{
+  "resource_pack_name": "more_charcoal",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "mcc_charcoal_block": {
+      "textures": "textures/blocks/charcoal_block"
+    },
+    "mcc_apple_charcoal_block": {
+      "textures": "textures/blocks/apple_charcoal_block"
+    },
+    "mcc_beet_charcoal_block": {
+      "textures": "textures/blocks/beet_charcoal_block"
+    },
+    "mcc_carrot_charcoal_block": {
+      "textures": "textures/blocks/carrot_charcoal_block"
+    },
+    "mcc_sugarcane_charcoal_block": {
+      "textures": "textures/blocks/sugarcane_charcoal_block"
+    },
+    "mcc_melon_charcoal_block": {
+      "textures": "textures/blocks/melon_charcoal_block"
+    },
+    "mcc_potato_charcoal_block": {
+      "textures": "textures/blocks/potato_charcoal_block"
+    },
+    "mcc_egg_charcoal_block": {
+      "textures": "textures/blocks/egg_charcoal_block"
+    },
+    "mcc_chorus_charcoal_block": {
+      "textures": "textures/blocks/chorus_charcoal_block"
+    },
+    "mcc_bread_charcoal_block": {
+      "textures": "textures/blocks/bread_charcoal_block"
+    }
+  }
+}
